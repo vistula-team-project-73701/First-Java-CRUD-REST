@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Invalid customer returns 400 Bad Request</title><style>body{font:17px system-ui;color:#15334e;background:#edf2f7;max-width:1100px;margin:28px auto}header,article{padding:22px;background:white;border:1px solid #cbd6e0;border-radius:8px;margin:18px 0}pre{font:16px/1.5 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}h1{font-size:25px}h2{font-size:21px}</style><header><h1>Invalid customer returns 400 Bad Request</h1><p>Student 73701 · Contributor 72930 · Actual local HTTP responses · 6 December 2026</p></header><article><h2>POST /api/customers — HTTP 400</h2><pre>{
+  &quot;method&quot;: &quot;POST&quot;,
+  &quot;path&quot;: &quot;/api/customers&quot;,
+  &quot;request&quot;: {
+    &quot;firstName&quot;: &quot;&quot;,
+    &quot;lastName&quot;: &quot;Smith&quot;,
+    &quot;email&quot;: &quot;invalid&quot;
+  },
+  &quot;status&quot;: 400,
+  &quot;headers&quot;: {
+    &quot;Content-Type&quot;: &quot;application/problem+json&quot;,
+    &quot;Transfer-Encoding&quot;: &quot;chunked&quot;,
+    &quot;Date&quot;: &quot;Sun, 06 Dec 2026 11:09:04 GMT&quot;,
+    &quot;Connection&quot;: &quot;close&quot;
+  },
+  &quot;response&quot;: {
+    &quot;type&quot;: &quot;about:blank&quot;,
+    &quot;title&quot;: &quot;Bad Request&quot;,
+    &quot;status&quot;: 400,
+    &quot;detail&quot;: &quot;Please correct the invalid fields.&quot;,
+    &quot;instance&quot;: &quot;/api/customers&quot;,
+    &quot;errors&quot;: {
+      &quot;email&quot;: &quot;\u043d\u0435\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e \u0441\u0444\u043e\u0440\u043c\u043e\u0432\u0430\u043d\u0430 email \u0430\u0434\u0440\u0435\u0441\u0430&quot;,
+      &quot;firstName&quot;: &quot;\u043d\u0435 \u043c\u043e\u0436\u0435 \u0431\u0443\u0442\u0438 \u043f\u0443\u0441\u0442\u0438\u043c&quot;
+    }
+  }
+}</pre></article></html>

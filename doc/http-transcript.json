@@ -1,0 +1,286 @@
+[
+  {
+    "method": "GET",
+    "path": "/api/info",
+    "request": null,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:01 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "version": "1.0.0",
+      "studentId": "73701",
+      "applicationName": "Customer Manager REST"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers/statistics",
+    "request": null,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:03 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "totalCustomers": 0,
+      "contributorStudentId": "72930"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/customers",
+    "request": {
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john@example.com"
+    },
+    "status": 201,
+    "headers": {
+      "Location": "/api/customers/1",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:03 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "id": 1,
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john@example.com"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers",
+    "request": null,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:03 GMT",
+      "Connection": "close"
+    },
+    "response": [
+      {
+        "id": 1,
+        "firstName": "John",
+        "lastName": "Smith",
+        "email": "john@example.com"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers/1",
+    "request": null,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:03 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "id": 1,
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john@example.com"
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/api/customers/1",
+    "request": {
+      "firstName": "John",
+      "lastName": "Brown",
+      "email": "john.brown@example.com"
+    },
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:03 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "id": 1,
+      "firstName": "John",
+      "lastName": "Brown",
+      "email": "john.brown@example.com"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/customers",
+    "request": {
+      "firstName": "Jane",
+      "lastName": "Miller",
+      "email": "jane@example.com"
+    },
+    "status": 201,
+    "headers": {
+      "Location": "/api/customers/2",
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:04 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "id": 2,
+      "firstName": "Jane",
+      "lastName": "Miller",
+      "email": "jane@example.com"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers?name=John",
+    "request": null,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:04 GMT",
+      "Connection": "close"
+    },
+    "response": [
+      {
+        "id": 1,
+        "firstName": "John",
+        "lastName": "Brown",
+        "email": "john.brown@example.com"
+      }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers/statistics",
+    "request": null,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:04 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "totalCustomers": 2,
+      "contributorStudentId": "72930"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/api/customers",
+    "request": {
+      "firstName": "",
+      "lastName": "Smith",
+      "email": "invalid"
+    },
+    "status": 400,
+    "headers": {
+      "Content-Type": "application/problem+json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:04 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "type": "about:blank",
+      "title": "Bad Request",
+      "status": 400,
+      "detail": "Please correct the invalid fields.",
+      "instance": "/api/customers",
+      "errors": {
+        "email": "\u043d\u0435\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e \u0441\u0444\u043e\u0440\u043c\u043e\u0432\u0430\u043d\u0430 email \u0430\u0434\u0440\u0435\u0441\u0430",
+        "firstName": "\u043d\u0435 \u043c\u043e\u0436\u0435 \u0431\u0443\u0442\u0438 \u043f\u0443\u0441\u0442\u0438\u043c"
+      }
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/customers/1",
+    "request": null,
+    "status": 204,
+    "headers": {
+      "Date": "Sun, 06 Dec 2026 11:09:05 GMT",
+      "Connection": "close"
+    },
+    "response": null
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers/1",
+    "request": null,
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/problem+json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:06 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "type": "about:blank",
+      "title": "Not Found",
+      "status": 404,
+      "detail": "Customer 1 was not found.",
+      "instance": "/api/customers/1"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers/statistics",
+    "request": null,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:06 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "totalCustomers": 1,
+      "contributorStudentId": "72930"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers/statistics",
+    "request": null,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:23 GMT",
+      "Connection": "close"
+    },
+    "response": {
+      "totalCustomers": 1,
+      "contributorStudentId": "72930"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/api/customers",
+    "request": null,
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Transfer-Encoding": "chunked",
+      "Date": "Sun, 06 Dec 2026 11:09:23 GMT",
+      "Connection": "close"
+    },
+    "response": [
+      {
+        "id": 2,
+        "firstName": "Jane",
+        "lastName": "Miller",
+        "email": "jane@example.com"
+      }
+    ]
+  }
+]

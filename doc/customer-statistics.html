@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Dynamic statistics: empty and populated database</title><style>body{font:17px system-ui;color:#15334e;background:#edf2f7;max-width:1100px;margin:28px auto}header,article{padding:22px;background:white;border:1px solid #cbd6e0;border-radius:8px;margin:18px 0}pre{font:16px/1.5 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}h1{font-size:25px}h2{font-size:21px}</style><header><h1>Dynamic statistics: empty and populated database</h1><p>Student 73701 · Contributor 72930 · Actual local HTTP responses · 6 December 2026</p></header><article><h2>GET /api/customers/statistics — HTTP 200</h2><pre>{
+  &quot;method&quot;: &quot;GET&quot;,
+  &quot;path&quot;: &quot;/api/customers/statistics&quot;,
+  &quot;request&quot;: null,
+  &quot;status&quot;: 200,
+  &quot;headers&quot;: {
+    &quot;Content-Type&quot;: &quot;application/json&quot;,
+    &quot;Transfer-Encoding&quot;: &quot;chunked&quot;,
+    &quot;Date&quot;: &quot;Sun, 06 Dec 2026 11:09:03 GMT&quot;,
+    &quot;Connection&quot;: &quot;close&quot;
+  },
+  &quot;response&quot;: {
+    &quot;totalCustomers&quot;: 0,
+    &quot;contributorStudentId&quot;: &quot;72930&quot;
+  }
+}</pre></article><article><h2>GET /api/customers/statistics — HTTP 200</h2><pre>{
+  &quot;method&quot;: &quot;GET&quot;,
+  &quot;path&quot;: &quot;/api/customers/statistics&quot;,
+  &quot;request&quot;: null,
+  &quot;status&quot;: 200,
+  &quot;headers&quot;: {
+    &quot;Content-Type&quot;: &quot;application/json&quot;,
+    &quot;Transfer-Encoding&quot;: &quot;chunked&quot;,
+    &quot;Date&quot;: &quot;Sun, 06 Dec 2026 11:09:04 GMT&quot;,
+    &quot;Connection&quot;: &quot;close&quot;
+  },
+  &quot;response&quot;: {
+    &quot;totalCustomers&quot;: 2,
+    &quot;contributorStudentId&quot;: &quot;72930&quot;
+  }
+}</pre></article></html>

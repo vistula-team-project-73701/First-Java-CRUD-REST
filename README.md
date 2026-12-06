@@ -124,7 +124,8 @@ Repository owner (73701): base customer CRUD, shared browser/API data flow, vali
 
 Partner account (72930): statistics controller, repository-backed count, browser summary and regression tests through a reviewed Pull Request.
 
-Statistics contribution and reciprocal PR links will be added after review.
+- Partner's merged statistics PR in this repository: [vistula-team-project-72930 — PR #1](https://github.com/vistula-team-project-73701/First-Java-CRUD-REST/pull/1).
+- Reciprocal merged statistics PR in the partner repository: [vistula-team-project-73701 — PR #1](https://github.com/vistula-team-project-72930/First-Java-CRUD-REST/pull/1).
 
 ## Submission
 
