@@ -1,0 +1,31 @@
+@base = http://localhost:8080
+### All customers
+GET {{base}}/api/customers
+### Create; save generated ID for subsequent requests
+POST {{base}}/api/customers
+Content-Type: application/json
+
+{"firstName":"John","lastName":"Smith","email":"john@example.com"}
+
+> {% client.global.set("customerId", response.body.id); %}
+
+### Read the created customer
+GET {{base}}/api/customers/{{customerId}}
+### Update
+PUT {{base}}/api/customers/{{customerId}}
+Content-Type: application/json
+
+{"firstName":"John","lastName":"Brown","email":"john.brown@example.com"}
+### Filter
+GET {{base}}/api/customers?name=John
+### Delete
+DELETE {{base}}/api/customers/{{customerId}}
+### Expected 404 after deletion
+GET {{base}}/api/customers/{{customerId}}
+### Validation error: expected 400
+POST {{base}}/api/customers
+Content-Type: application/json
+
+{"firstName":"","lastName":"Smith","email":"invalid"}
+### Public application information
+GET {{base}}/api/info
