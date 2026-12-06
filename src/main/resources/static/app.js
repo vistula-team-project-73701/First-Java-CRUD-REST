@@ -10,7 +10,8 @@ function node(tag,value){const n=document.createElement(tag);n.textContent=value
 function reset(){$('form').reset();$('id').value='';$('heading').textContent='Create customer';}
 async function load(){
   const customers=await api('/api/customers?'+new URLSearchParams({name:$('name').value}));
-  $('count').textContent=`Matching customers: ${customers.length}.`;
+  const stats=await api('/api/customers/statistics');
+  $('count').textContent=`Total customers: ${stats.totalCustomers}. Matching: ${customers.length}.`;
   $('customers').replaceChildren();
   for(const customer of customers){
     const row=node('tr','');row.append(node('td',customer.id),node('td',`${customer.firstName} ${customer.lastName}`),node('td',customer.email));

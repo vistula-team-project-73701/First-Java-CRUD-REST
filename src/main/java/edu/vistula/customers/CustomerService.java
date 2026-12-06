@@ -23,4 +23,5 @@ public class CustomerService {
         return repository.save(customer);
     }
     @Transactional public void delete(long id) { repository.delete(get(id)); }
+    public long count() { return repository.count(); }
 }
