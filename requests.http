@@ -29,3 +29,6 @@ Content-Type: application/json
 {"firstName":"","lastName":"Smith","email":"invalid"}
 ### Public application information
 GET {{base}}/api/info
+
+### Live count and partner contributor ID
+GET {{base}}/api/customers/statistics
